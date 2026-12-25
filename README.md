@@ -1,19 +1,17 @@
 # 🏥 Clínica Vida+ — Sistema de Gestão Clínica
 
-Sistema desktop de gestão de clínica médica desenvolvido em Python, com banco de dados SQLite e interface gráfica Tkinter.
+Sistema desktop de gestão de clínica médica desenvolvido em Python, utilizando SQLite para armazenamento de dados e Tkinter para interface gráfica.
 
 ## 📌 Sobre o projeto
 
-O Clínica Vida+ foi desenvolvido como projeto acadêmico do curso de Análise e Desenvolvimento de Sistemas, com o objetivo de facilitar o gerenciamento das atividades de uma clínica médica.
-
-O sistema permite organizar informações de pacientes, médicos, consultas, atendimentos e exames.
+O Clínica Vida+ é um projeto acadêmico desenvolvido durante o curso de Análise e Desenvolvimento de Sistemas, com o objetivo de facilitar o gerenciamento das atividades de uma clínica médica.
 
 ## ⚙️ Funcionalidades
 
 - Cadastro e consulta de pacientes.
 - Cadastro e consulta de médicos.
 - Agendamento de consultas.
-- Verificação de disponibilidade de médicos.
+- Verificação de disponibilidade médica.
 - Prevenção de conflitos de horários.
 - Cancelamento de consultas.
 - Registro de atendimentos.
@@ -32,43 +30,52 @@ O sistema permite organizar informações de pacientes, médicos, consultas, ate
 
 ```text
 clinica-vida/
-│
 ├── app.py
 ├── main.py
 ├── banco.py
 ├── .gitignore
-│
 └── modulos/
     ├── pacientes.py
     ├── medicos.py
     ├── agendamentos.py
     ├── atendimentos.py
-    ├── exames.py
     └── relatorios.py
 ```
 
+As funcionalidades de exames estão implementadas em `app.py` e `banco.py`.
+
 ## ▶️ Como executar
 
-1. Instale o Python no computador.
-2. Faça o download ou clone este repositório.
-3. Abra o terminal na pasta do projeto.
+1. Instale o Python.
+2. Clone o repositório:
+
+```bash
+git clone https://github.com/fabiolsweber13/clinica-vida.git
+```
+
+3. Entre na pasta:
+
+```bash
+cd clinica-vida
+```
+
 4. Execute:
 
 ```bash
 python app.py
 ```
 
-O banco de dados SQLite é utilizado para armazenar as informações do sistema.
+O banco SQLite é preparado pelo próprio sistema.
 
 ## 🔒 Segurança e privacidade
 
 O projeto considera os princípios da Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018).
 
-Esta versão possui armazenamento local e não deve ser utilizada para armazenar dados reais de pacientes sem a implementação de medidas adicionais de segurança, controle de acesso e proteção dos dados.
+Esta versão utiliza armazenamento local e não deve armazenar dados reais de pacientes sem medidas adicionais de segurança, controle de acesso e proteção das informações.
 
 ## 🎓 Finalidade
 
-Projeto acadêmico desenvolvido para aplicar conhecimentos de programação, banco de dados, desenvolvimento de interfaces gráficas e organização de sistemas.
+Projeto acadêmico para aplicação prática de conhecimentos de programação, banco de dados, interfaces gráficas e desenvolvimento de sistemas.
 
 ## 👨‍💻 Autor
 
