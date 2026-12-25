@@ -1,0 +1,19 @@
+
+# Banco de dados
+*.db
+*.sqlite
+*.sqlite3
+
+# Arquivos temporarios do Python
+__pycache__/
+*.py[cod]
+
+# Backups
+app_backup.py
+
+# Documentos do projeto
+*.docx
+
+# Ambientes virtuais
+venv/
+.venv/
